@@ -112,7 +112,8 @@ ul, ol {
 }
 
 .pub-authors,
-.pub-venue {
+.pub-venue,
+.conference-host {
     margin-bottom: 0.1cm;
 }
 
